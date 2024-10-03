@@ -34,7 +34,7 @@ Add a file with the player's name in **lowercase** ending with `.png`, like `gor
 This uses the same file as the capes for the texture.
 
 
-## Example of resource pack structure:
+## Example of resource pack structure
 ```
 <Resource Pack>/
 ├─ assets/
